@@ -1,0 +1,4 @@
+# Repo nay build tren macOS runner — moi file text phai la LF trong git,
+# neu khong script trong workflow se loi khi chay.
+* text=auto eol=lf
+*.pbxproj binary
