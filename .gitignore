@@ -1,0 +1,18 @@
+# Xcode project is generated from project.yml by XcodeGen — never commit it.
+*.xcodeproj/
+*.xcworkspace/
+build/
+DerivedData/
+Payload/
+*.ipa
+*.dSYM.zip
+
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit certificates, keys or Apple ID material
+*.p12
+*.mobileprovision
+*.cer
+.env
